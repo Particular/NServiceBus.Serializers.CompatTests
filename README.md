@@ -52,7 +52,6 @@ To add tests for a new serializer, follow these steps:
 * Create a facade class for the new serializer, implementing `ISerializerFacade`.
 * Define the class in the folder matching the serializer lowest supported version of NServiceBus. E.g., if the decision is to introduce a new serializer in NServiceBus 7.3, define the new facade in the `NServiceBus7.3` folder.
 * Add a link to the new serializer facade file to all subsequent NServiceBus supported versions
-* In Octopus, add a manual step to the serializer project to ensure the release to production process checks for compatibility tests results. For an example, look at the [NServiceBus release process steps](https://deploy.particular.net/app#/Spaces-1/projects/nservicebus/deployments/process/steps?actionId=9adbe00e-a81f-4346-8801-0eef1424a917).
 
 ## Exclusions
 
