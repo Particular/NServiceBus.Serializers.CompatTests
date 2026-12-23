@@ -14,9 +14,16 @@
     <PackageReference Include="NServiceBus" Version="3.3.*" />
   </ItemGroup>
 
+  <!-- NServiceBus 3.3 requires exactly log4net 1.2.10, and these tests must run against what shipped. Later log4net versions are also signed with a different key, so NServiceBus 3.3 can't load them. -->
   <ItemGroup>
     <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-2cwj-8chv-9pp9" />
     <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-4f7c-pmjv-c25w" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-834f-w75c-wxm6" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-j8mm-w573-8v6c" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-jqh7-qm7m-vcgg" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-qwr2-h49j-j5m8" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-r5vq-477m-wcfc" />
+    <NuGetAuditSuppress Include="https://github.com/advisories/GHSA-wf3f-44xg-jxj3" />
   </ItemGroup>
 
   <ItemGroup>
